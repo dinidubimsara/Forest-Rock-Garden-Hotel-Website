@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Gallery</title>
+	<link rel="icon" href="/images/ForestRock Imgs/tab-icon.png" type="png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+	<header>
+		<nav class="navigation fixed-nav">
+			<div class="navigation__logo">
+				<a href="/index.html">
+					<h2 class="navigation__logo-text">hotel forest rock</h2>
+				</a>
+			</div>
+			<div class="navigation__menu-1">
+				<ul class="navigation-list">
+					<li class="navigation__list-items">
+						<a href="/pages/rooms.html">Rooms</a>
+					</li>
+					<li class="navigation__list-items">
+						<a href="/pages/offers.html">Offers</a>
+					</li>
+					<li class="navigation__list-items">
+						<a href="/pages/gallery.html">Gallery</a>
+					</li>
+				</ul>
+			</div>
+			<div class="navigation__search-bar">
+				<input type="search" class="searchbar" placeholder="Search...">
+				<button class="nav__search">
+					<svg class="search">
+						<use xlink:href="/images/sprite.svg#icon-search"></use>
+					</svg>
+				</button>
+			</div>
+			<div class="navigation__menu-2">
+				<div class="navigation__more-option">
+					<div class="btn-container">
+						<button class="nav__btn-dot">
+							<svg class="dot-horizo">
+								<use xlink:href="/images/sprite.svg#icon-dots-three-horizontal"></use>
+							</svg>
+						</button>
+						<div class="nav__more-option">
+							<ul class="more-option__list">
+								<li class="moreoption__list-items"><a href="/pages/dining.html">Dining</a></li>
+								<li class="moreoption__list-items"><a href="/pages/facilities.html">Facilities</a>
+								</li>
+								<li class="moreoption__list-items"><a href="/pages/spa.html">Spa</a></li>
+								<li class="moreoption__list-items"><a href="/pages/wedding&function.html">Wedding
+										and function</a></li>
+								<li class="moreoption__list-items"><a href="/pages/experience.html">Experience</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+				</div>
+
+				<div class="navigation__button">
+					<button class="button navigation-button--primary" id="bookNowBtn">Book now</button>
+				</div>
+				<div class="nav__bokking-dropdown hide-booking" id="bookingDropdown">
+					<svg class="dot-horizo center-icon">
+						<use xlink:href="/images/sprite.svg#icon-cheveron-down"></use>
+					</svg>
+					<p class="hotel-name-dropdown">Forest Rock Garden</p>
+
+					<div class="calender-range">
+						<span class="datepicker-toggle">
+							<span class="datepicker-toggle-button"></span>
+							<input type="date" class="datepicker-input">
+						</span>
+						<span class="datepicker-toggle">
+							<span class="datepicker-toggle-button"></span>
+							<input type="date" class="datepicker-input">
+						</span>
+					</div>
+					<div class="booking-dates height-dates">
+						<p class="current-date bold"></p>
+						<p class="leave-date bold"></p>
+					</div>
+					<div class="booking-dates booking-dates-text">
+						<p class="current-date checking-text">Check-In</p>
+						<p class="leave-date checking-text">Check-out</p>
+					</div>
+					<div class="country-option">
+						<label for="country">Nationality</label>
+						<select>
+							<option selected value="0">Sri Lanka</option>
+							<option value="1">Foreign</option>
+						</select>
+
+					</div>
+					<div class="btn"><button class="button navigation-button--primary btn--center">
+							<a href="/pages/booknow.html" class="btn-bk">Book now</a></button>
+					</div>
+				</div>
+				<div class="nav__user">
+					<div class="nav__user-img">
+
+					</div>
+					<span class="icon-dropdown">
+						<svg class="dot-horizo">
+							<use xlink:href="/images/sprite.svg#icon-cheveron-down"></use>
+						</svg>
+					</span>
+					<ul class="user-option">
+						<li class="user-option__items--head">Account</li>
+						<!-- <li class="user-option__items"><a href="#">Settings</a></li> -->
+						<li class="user-option__items"><a href="/pages/booknow.html">Booking history</a></li>
+						<li class="user-option__items"><a href="/pages/Gethelp.html">Get help</a></li>
+						<li class="user-option__items"><a href="#">Sign out</a></li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</header>
+	<div class="account-sign-in sign-form-display">
+		<h1 class="account">My Account</h1>
+		<div class="form-container-sign">
+			<div class="user-flex">
+				<h2 class="sign-in">Sign IN</h2>
+				<div class="form-container-In">
+					<form action="signin.php" method="POST">
+						<input type="text" name="name" id="" placeholder="Name" required>
+						<input type="email" name="email" id="" placeholder="E-mail" required>
+						<input type="text" placeholder="Mobile-number" name="mobile">
+					</form>
+				</div>
+				<div class="sesion-control">
+					<input type="checkbox">
+					<p class="keep-me">Keep me logged in</p>
+				</div>
+				<div class="btn-section">
+					<button class="button navigation-button--primary btn--signin" id="bookNowBtn">Sign in</button>
+					<!-- <p class="forgot-password">
+                        <a href="#">forgot password ?</a>
+                    </p> -->
+				</div>
+			</div>
+			<div class="user-flex">
+				<h2 class="sign-in">Cancel Booking</h2>
+				<div class="form-container-In">
+					<form action="">
+						<input type="email" name="" id="" placeholder="E-mail">
+						<input type="text" placeholder="Itinerary Booking number">
+						<input type="text" placeholder="Mobile-number">
+					</form>
+				</div>
+
+				<div class="btn-section">
+					<button class="button navigation-button--primary btn--signin" id="bookNowBtn">Cancel
+						Booking</button>
+				</div>
+			</div>
+		</div>
+		<button class="button navigation-button--primary align" id="bookNowBtn">close</button>
+	</div>
+
+	<section class="text-p">
+		<div class="home-main__text-container">
+			<h1 class="text-header">
+				<span class="text-header__small text-header__small--get-help" id="text-width">Photo</span>
+				<span class="text-header__big border-bottom get-help">Gallery</span>
+			</h1>
+
+			<p class="hotel-name hotel-name--des">TAKE A GLIMPSE OF FOREST ROCK GARDEN ANURADHAPURA</p>
+			<p class="about-hotel">
+				From the spectacular views of the quaint Thissa Reservoir to the unrivalled comforts of our luxury hotel
+				in Anuradhapura – the experiences at this exclusive resort brings bliss to all your senses. With
+				exquisite dining spaces, masterfully made cocktails, and food cooked to perfection, everything at Forest
+				Rock Garden is curated to ensure your satisfaction and happiness! Have a glimpse of what amazing things
+				and offerings await you at our humble and elegant accommodation option!
+			</p>
+		</div>
+	</section>
+	<div class="gallery-tab">
+		<div class="gallery-btns">
+			<button class="tab-btn active">All</button>
+			<button class="tab-btn">ARIAL</button>
+			<button class="tab-btn">INTERIOR</button>
+			<button class="tab-btn">EXTERIOR</button>
+			<button class="tab-btn">ROOMS</button>
+			<button class="tab-btn">DINING</button>
+			<button class="tab-btn">FACILITIES</button>
+			<div class="line"></div>
+		</div>
+		<!-- All............................................. -->
+		<div class="gallery-grid active">
+			<img src="/images/ForestRock Imgs/images.jpeg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/rooms ForestRockBig.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/HMOffer.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/finalBack.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/Faci.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/pool.jpeg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/elephantcouple.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/you-yourself-as-much.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img1.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img3.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img6.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img7.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img8.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img9.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img10.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img11.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img12.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img13.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img14.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img1.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img1.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img3.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img3.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img6.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img7.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img8.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img9.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img10.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img10.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img6.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img7.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/Deluxe.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img12.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img8.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img9.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img14.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img1.jpg" alt="img-gallery">
+		</div>
+		<!-- Arial............................................. -->
+		<div class="gallery-grid">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img1.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img3.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img6.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img7.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img8.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img9.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img10.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img11.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img12.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img13.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/arial_img14.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/Deluxe.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/Deluxe.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/Deluxe.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/Deluxe.jpg" alt="img-gallery">
+		</div>
+		<!-- Interior............................................. -->
+		<div class="gallery-grid">
+			<img src="/images/ForestRock Imgs/GALLERY/inte_1.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/inte_2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/inte_3.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/inte_4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/inte_5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/inte_6.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/inte_7.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/inte_8.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/inte_9.jpg" alt="img-gallery">
+		</div>
+
+		<!--Exterior...............................................-->
+		<div class="gallery-grid">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img1.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img3.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img6.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img7.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img8.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img9.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img10.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img11.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img12.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img13.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img14.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img15.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img16.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img17.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img18.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img19.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/exte_img20.jpg" alt="img-gallery">
+		</div>
+		<!-- Rooms............................ -->
+		<div class="gallery-grid">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img1.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img3.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img6.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img7.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img8.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img9.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img10.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img11.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img12.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img13.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img14.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img15.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img16.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img17.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img18.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img19.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img20.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img21.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img22.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img23.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img24.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/room_img25.jpg" alt="img-gallery">
+		</div>
+
+		<!--Dining.......................................................-->
+		<div class="gallery-grid">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img1.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img3.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img6.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img7.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img8.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img9.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img10.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img11.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img12.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img13.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img14.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img15.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img16.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/dining_img17.jpg" alt="img-gallery">
+		</div>
+
+		<!--Facilities......................................................-->
+		<div class="gallery-grid">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img1.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img2.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img3.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img4.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img5.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img6.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img7.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/inte_1.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img8.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img9.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img12.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img13.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img14.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img10.jpg" alt="img-gallery">
+			<img src="/images/ForestRock Imgs/GALLERY/fac_img11.jpg" alt="img-gallery">
+		</div>
+	</div>
+
+	<div class="elephant-img-container">
+		<img src="/images/ForestRock Imgs/eleVarnish.png" alt="eleVarnish">
+	</div>
+	<footer class="Footer-landing">
+		<div class="footer-landing__container">
+			<div class="container__childs">
+				<ul class="footer__list">
+					<li class="footer__list-items"><a href="/index.html">Home</a>
+						<span class="rarr">
+							&rarr;
+						</span>
+
+					</li>
+					<li class="footer__list-items"><a href="/pages/dining.html">Dining <span
+								class="rarr">&rarr;</span></a></li>
+					<li class="footer__list-items"><a href="#">Location <span class="rarr">&rarr;</span></a></li>
+				</ul>
+			</div>
+			<div class="container__childs">
+				<ul class="footer__list">
+					<li class="footer__list-items"><a href="/pages/rooms.html">Rooms <span
+								class="rarr">&rarr;</span></a></li>
+					<li class="footer__list-items"><a href="/pages/facilities.html">Facilities <span
+								class="rarr">&rarr;</span></a></li>
+					<li class="footer__list-items"><a href="/pages/experience.html">Experience <span
+								class="rarr">&rarr;</span></a></li>
+				</ul>
+			</div>
+			<div class="container__childs">
+				<ul class="footer__list">
+					<li class="footer__list-items"><a href="/pages/offers.html">Offers <span
+								class="rarr">&rarr;</span></a></li>
+					<li class="footer__list-items"><a href="/pages/wedding&function.html">Wedding and Functions <span
+								class="rarr">&rarr;</span></a>
+					</li>
+					<li class="footer__list-items"><a href="/pages/gallery.html">Gallery <span
+								class="rarr">&rarr;</span></a></li>
+				</ul>
+			</div>
+			<div class="container__childs">
+				<ul class="footer__list">
+					<li class="footer__list-items"><a href="#">Back to top <span class="rarr">&rarr;</span></a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="hotel-name-big">
+			<h1 class="hotel-name-big-letter">
+				ForestRock
+			</h1>
+			<p class="street">
+				No 341, Andarawewa, Trincomalee Road, Sinharagama
+				<span class="street__mobile">0252 033 000</span>
+			</p>
+		</div>
+		<div class="footer-icons">
+			<div class="footer-icons__social-media">
+				<a href="#">
+					<svg class="social">
+						<use xlink:href="/images/sprite.svg#icon-facebook2"></use>
+					</svg>
+				</a>
+				<a href="#">
+					<svg class="social">
+						<use xlink:href="/images/sprite.svg#icon-instagram"></use>
+					</svg>
+				</a>
+				<a href="#">
+					<svg class="social">
+						<use xlink:href="/images/sprite.svg#icon-twitter"></use>
+					</svg>
+				</a>
+			</div>
+			<div class="footer-icons__hash-tag">
+				<p class="lets-get">Let's get social with</p>
+				<p class="hash-tag">#ForestRock</p>
+			</div>
+		</div>
+		<div class="stripe">
+			<div class="policy-tab">
+				<p class="policies"><a href="#">GDPR compliance</a></p>
+				<p class="policies"><a href="#">Privacy and policy</a></p>
+				<p class="policies"><a href="#">Terms and Condition</a></p>
+				<p class="policies"><a href="#">Site map</a></p>
+			</div>
+			<div class="copy-rights">
+				<p class="copy"><a href="#">&copy; 2024 Forest Rock Garden. All Rights Reserved</a></p>
+			</div>
+			<div class="group">
+				<p class="group-work">
+					<a href="#">Website Designed and Developed by GroupWeb</a>
+				</p>
+			</div>
+		</div>
+	</footer>
+	<!-- <script>
+		const tabs = document.querySelectorAll('.tab-btn');
+		const all_content = document.querySelectorAll('.gallery-grid');
+
+		tabs.forEach((tab, index) => {
+			tab.addEventListener('click', (e) => {
+				tabs.forEach(tab => { tab.classList.remove('active') });
+				tab.classList.add('active');
+
+				let line = document.querySelector('.line');
+				line.style.width = e.target.offsetWidth + "px"
+				line.style.left = e.target.offsetLeft + "px"
+
+				all_content.forEach(content => { content.classList.remove('active') });
+				all_content[index].classList.add('active')
+			})
+
+		})
+	</script> -->
+	<script src="/js/script.js"></script>
+</body>
+
+</html>
